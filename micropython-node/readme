@@ -1,0 +1,32 @@
+
+
+boot.py    boots up
+main.py    executed after boot.py
+
+
+Micropython
+https://micropython.org/download/LILYGO_TTGO_LORA32/
+
+
+- Listing file 
+import os
+os.listdir()
+
+
+- NOte, for Download to device => remove TTGO-Module from Holder
+
+
+- ampy
+export AMPY_PORT=/dev/ttyACM2
+
+ampy ls
+
+ampy run main.py
+
+
+# Change History
+
+- Support invPIN to support Button or LED
+- Infrared Light Barrier Sensor Module with NPN Output 3-5 V DC Operation
+
+
